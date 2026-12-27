@@ -4,8 +4,8 @@
 
 This project is an end-to-end Power BI dashboard built to analyze sales performance against targets across regions, product categories, and individual salespeople. It uses a multi-table sales dataset (Sales, Targets, Product, Region, Salesperson, Reseller) connected through a proper star-schema data model.
 
-The dashboard tracks total sales, target achievement, units sold, and profit, and includes an interactive scatter chart comparing individual sales volume against target achievement percentage.
-
+- Built a relational data model connecting 8 tables: Sales Sheet, Targets, Product, Region, Salesperson, SalespersonRegion, Reseller, and a custom Calendar table.
+  
 ## 🖼️ Dashboard Preview
 
 ![Sales Performance Dashboard](Power%20bi%20Dashboard%20.png)
@@ -39,4 +39,4 @@ The dashboard includes six visual types:
 - Donut chart: Total Sales by Region
 - Bar chart: Total Sales by Category
 - Table: Salesperson performance (Total Sales, Total Target, Target Achievement %)
-- Scatter chart: Total Sales vs Target
+-  Scatter chart: Total Sales vs Target Achievement % by Salesperson
